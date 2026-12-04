@@ -8,6 +8,13 @@ and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 This changelog is generated automatically based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## [0.11.0](https://github.com/GoogleCloudPlatform/terraform-google-secret-manager/compare/v0.10.0...v0.11.0) (2026-12-04)
+
+
+### Features
+
+* **deps:** Update Terraform Google Provider to v8 (major) ([#158](https://github.com/GoogleCloudPlatform/terraform-google-secret-manager/issues/158)) ([dda66c3](https://github.com/GoogleCloudPlatform/terraform-google-secret-manager/commit/dda66c332203369e0aea0840b59de9f2df0714cd))
+
 ## [0.10.0](https://github.com/GoogleCloudPlatform/terraform-google-secret-manager/compare/v0.9.0...v0.10.0) (2026-10-08)
 
 
