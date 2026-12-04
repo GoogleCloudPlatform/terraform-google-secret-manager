@@ -16,7 +16,7 @@
 
 module "secret-manager" {
   source  = "GoogleCloudPlatform/secret-manager/google"
-  version = "~> 0.5"
+  version = "~> 0.10"
 
   project_id = var.project_id
   secrets = [
